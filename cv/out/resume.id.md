@@ -18,6 +18,7 @@ Data scientist dan arsitek data enterprise dengan pengalaman lebih dari 8 tahun 
 - Membangun prototipe chatbot RAG di Telegram untuk mengotomatiskan dukungan teknis L1 pengguna ALELEON Supercomputer. Chatbot ini hanya menjawab berdasarkan wiki resmi dan bisa membuat skrip job Slurm dari permintaan bahasa alami.
 - Merancang arsitektur microservices (embedding bge-m3, pencarian hibrida Qdrant, reranking ColBERT, Qwen3.5-35B via vLLM di AMD ROCm) pada GPU ASUS AMD Radeon AI PRO R9700.
 - Mencapai akurasi 81,8% pada 55 soal uji domain (93,3% dalam menolak pertanyaan di luar cakupan); dikerjakan sebagai tesis M.Sc. EURECOM di bawah bimbingan Prof. Simone Rossi dan Wilson Lisan.
+- <https://sadasa.id/labs/llm-hpc-support/>
 
 **PT Sadasa Akademi Indonesia (Sadasa Academy) — Chief Executive Officer & Co-founder** — Feb 2019 – Saat ini
 *Yogyakarta, Indonesia*

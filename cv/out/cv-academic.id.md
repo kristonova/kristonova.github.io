@@ -36,6 +36,7 @@ Data scientist dan arsitek data enterprise dengan pengalaman lebih dari 8 tahun 
 - Menguji beban layanan dengan permintaan bersamaan: throughput tertahan di sekitar 0,05 permintaan per detik dan latensi rata-rata naik dari 20,4 detik menjadi 230,6 detik pada 16 pengguna bersamaan; ini menunjukkan mesin inferensi satu GPU bersifat compute-bound.
 - Merancang evaluasi akurasi empat tingkat (fakta langsung, multi-chunk, penalaran, anti-halusinasi) yang dinilai bersama pembimbing perusahaan: akurasi keseluruhan 81,8%, dengan akurasi penalaran 60% karena sebagian konten wiki sudah usang dan tidak konsisten.
 - Laporan tesis “Development of a Large Language Model (LLM) Prototype for L1 High-Performance Computing (HPC) Support”, disidangkan pada 2 Juli 2026; pembimbing Prof. Simone Rossi dan Wilson Lisan.
+- <https://sadasa.id/labs/llm-hpc-support/>
 
 **Semester Project M.Sc. — Kompresi KV Cache untuk Text-to-SQL dengan LLM — EURECOM, Data Science Department** — Sep 2025 – Feb 2026
 *Peneliti Mahasiswa (tim dua orang)*
@@ -44,6 +45,7 @@ Data scientist dan arsitek data enterprise dengan pengalaman lebih dari 8 tahun 
 - Mengintegrasikan NVIDIA kvpress untuk membandingkan kompresi FINCH (query-aware) dengan Expected Attention (query-agnostic) pada Qwen3-4B di klaster H100, mencakup 72 konfigurasi: 8 skenario ablasi kumulatif × 4 rasio kompresi ditambah baseline tanpa kompresi, pada 132 soal BIRD dev yang dikelompokkan berimbang menurut tingkat kesulitan.
 - FINCH dengan rasio kompresi 0,6 mencapai execution accuracy 51,52%, di atas baseline tanpa kompresi (49,24%), sedangkan rasio 0,8 turun ke 43,94%; kompresi juga mencegah kegagalan out-of-memory pada tahap self-correction.
 - Dibimbing oleh Prof. Paolo Papotti dan Giulio Corallo (PhD); dikerjakan bersama Tommaso La Malfa dan menghasilkan kode, laporan akhir, presentasi, serta demo.
+- <https://sadasa.id/labs/nl2sql-kv-cache-erp/>
 
 **Skripsi — Preservasi Data pada Lingkungan Big Data — Universitas Gadjah Mada** — Feb 2017 – Nov 2017
 *Peneliti Utama*
@@ -72,6 +74,7 @@ Data scientist dan arsitek data enterprise dengan pengalaman lebih dari 8 tahun 
 - Membangun prototipe chatbot RAG di Telegram untuk mengotomatiskan dukungan teknis L1 pengguna ALELEON Supercomputer. Chatbot ini hanya menjawab berdasarkan wiki resmi dan bisa membuat skrip job Slurm dari permintaan bahasa alami.
 - Merancang arsitektur microservices (embedding bge-m3, pencarian hibrida Qdrant, reranking ColBERT, Qwen3.5-35B via vLLM di AMD ROCm) pada GPU ASUS AMD Radeon AI PRO R9700.
 - Mencapai akurasi 81,8% pada 55 soal uji domain (93,3% dalam menolak pertanyaan di luar cakupan); dikerjakan sebagai tesis M.Sc. EURECOM di bawah bimbingan Prof. Simone Rossi dan Wilson Lisan.
+- <https://sadasa.id/labs/llm-hpc-support/>
 
 **PT Sadasa Akademi Indonesia (Sadasa Academy) — Chief Executive Officer & Co-founder** — Feb 2019 – Saat ini
 *Yogyakarta, Indonesia*

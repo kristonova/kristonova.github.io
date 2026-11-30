@@ -217,7 +217,8 @@ def build_model(d: dict) -> dict:
                 e["tier"], head,
                 meta=bilingual(lambda lang, e=e: fmt_range(e["start"], e["end"], lang)),
                 sub=sub,
-                bullets=bilingual(lambda lang, e=e: pick_list(e.get("bullets"), lang))))
+                bullets=bilingual(lambda lang, e=e: pick_list(e.get("bullets"), lang)),
+                links=e.get("links", [])))
         sections[key] = entries
 
     # --- experience (with nested client engagements) -----------------------

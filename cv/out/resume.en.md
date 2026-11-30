@@ -18,6 +18,7 @@ Data scientist and enterprise data architect with 8+ years designing national-sc
 - Built a proof-of-concept RAG chatbot on Telegram that automates level-1 user support for the ALELEON Supercomputer, answering only from its official wiki and generating Slurm job scripts from natural-language requests.
 - Designed the microservices stack (bge-m3 embeddings, Qdrant hybrid search, ColBERT reranking, Qwen3.5-35B served by vLLM on AMD ROCm) on an ASUS AMD Radeon AI PRO R9700 GPU.
 - Reached 81.8% accuracy on a 55-question domain test set (93.3% on refusing out-of-scope questions); delivered as the EURECOM M.Sc. thesis under Prof. Simone Rossi and Wilson Lisan.
+- <https://sadasa.id/labs/llm-hpc-support/>
 
 **PT Sadasa Akademi Indonesia (Sadasa Academy) — Chief Executive Officer & Co-founder** — Feb 2019 – Present
 *Yogyakarta, Indonesia*

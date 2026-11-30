@@ -36,6 +36,7 @@ Data scientist and enterprise data architect with 8+ years designing national-sc
 - Load-tested the service under concurrent users: throughput stayed at about 0.05 requests per second and average latency rose from 20.4 s to 230.6 s at 16 concurrent users, showing the single-GPU inference engine is compute-bound.
 - Designed a four-level accuracy evaluation (direct facts, multi-chunk, reasoning, anti-hallucination) graded with the company supervisor: 81.8% overall, with reasoning at 60% limited mainly by outdated and inconsistent wiki content.
 - Thesis report “Development of a Large Language Model (LLM) Prototype for L1 High-Performance Computing (HPC) Support”, defended on 2 July 2026; supervised by Prof. Simone Rossi and Wilson Lisan.
+- <https://sadasa.id/labs/llm-hpc-support/>
 
 **M.Sc. Semester Project — KV Cache Compression for Text-to-SQL with LLMs — EURECOM, Data Science Department** — Sep 2025 – Feb 2026
 *Student Researcher (team of two)*
@@ -44,6 +45,7 @@ Data scientist and enterprise data architect with 8+ years designing national-sc
 - Integrated NVIDIA kvpress to compare query-aware FINCH against query-agnostic Expected Attention compression, running Qwen3-4B on an H100 cluster across 72 configurations: 8 cumulative ablation scenarios × 4 compression ratios plus an uncompressed baseline, on a difficulty-stratified 132-question BIRD dev subset.
 - FINCH at a 0.6 compression ratio reached 51.52% execution accuracy, above the uncompressed baseline (49.24%), while a 0.8 ratio fell to 43.94%; compression also prevented out-of-memory failures in the self-correction stage.
 - Supervised by Prof. Paolo Papotti and Giulio Corallo (PhD); delivered with Tommaso La Malfa as code, final report, and presentation with demo.
+- <https://sadasa.id/labs/nl2sql-kv-cache-erp/>
 
 **Bachelor Thesis — Data Preservation in Big Data Environments — Universitas Gadjah Mada** — Feb 2017 – Nov 2017
 *Principal Investigator*
@@ -72,6 +74,7 @@ Data scientist and enterprise data architect with 8+ years designing national-sc
 - Built a proof-of-concept RAG chatbot on Telegram that automates level-1 user support for the ALELEON Supercomputer, answering only from its official wiki and generating Slurm job scripts from natural-language requests.
 - Designed the microservices stack (bge-m3 embeddings, Qdrant hybrid search, ColBERT reranking, Qwen3.5-35B served by vLLM on AMD ROCm) on an ASUS AMD Radeon AI PRO R9700 GPU.
 - Reached 81.8% accuracy on a 55-question domain test set (93.3% on refusing out-of-scope questions); delivered as the EURECOM M.Sc. thesis under Prof. Simone Rossi and Wilson Lisan.
+- <https://sadasa.id/labs/llm-hpc-support/>
 
 **PT Sadasa Akademi Indonesia (Sadasa Academy) — Chief Executive Officer & Co-founder** — Feb 2019 – Present
 *Yogyakarta, Indonesia*
