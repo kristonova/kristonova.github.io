@@ -68,6 +68,11 @@ Data scientist dan arsitek data enterprise dengan pengalaman lebih dari 8 tahun 
 
 ## Pengalaman Profesional
 
+**PT Digitama Sinergi Indonesia (Digitama Consulting) — Tenaga Ahli Manajemen Data** — Sep 2026 – Des 2026
+*Yogyakarta, Indonesia*
+
+- Menyusun dan memaparkan Pedoman Manajemen Data Pemkab Sukamara, Kalimantan Tengah (arsitektur data, data induk dan referensi, basis data, kualitas data) untuk peralihan dari SPBE ke Pemerintahan Digital (PEMDI), selaras dengan Satu Data Indonesia, EPSS, SJIG, dan Indeks PEMDI.
+
 **EFISON Lisan Teknologi — HPC & AI Engineer (Magang M.Sc.)** — Feb 2026 – Jun 2026
 *Semarang, Indonesia*
 
@@ -175,6 +180,7 @@ Data scientist dan arsitek data enterprise dengan pengalaman lebih dari 8 tahun 
 
 ## Pembicara, Kuliah Umum & Seminar
 
+- **Focus Group Discussion (FGD)**, “Tata Kelola dan Arsitektur Data sebagai Landasan Analitik Pengambilan Keputusan (FGD 2 Penyiapan Kerangka Kerja Pengembangan SIPro sebagai Decision Support System),” *Badan Pengembangan Infrastruktur Wilayah (BPIW), Kementerian Pekerjaan Umum RI, Yogyakarta*. (Des 2026)
 - **Kuliah Tamu**, “NL2SQL and KV-Cache Compression — Research Trends in Computer Science and Electronics (Tren Penelitian Ilmu Komputer dan Elektronika),” *Bachelor of Computer Science, Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada*. (Nov 2026)
 - **Seminar**, “Strategi Pemanfaatan AI untuk Peningkatan Kapasitas Usaha — UMKM Go Smart: Kenali Gizi, Optimalkan AI,” *Kantor Wilayah Direktorat Jenderal Perbendaharaan Provinsi DIY, Kementerian Keuangan RI — Treasury Learning Center Yogyakarta*. (Okt 2026)
 - **Pembicara Tamu**, “Insight Session: Sustainable Life — Malam Kangen FMIPA UGM 2026, 71st Dies Natalis of the Faculty,” *Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada*. (Sep 2026)

@@ -12,6 +12,11 @@ Data scientist and enterprise data architect with 8+ years designing national-sc
 
 ## Professional Experience
 
+**PT Digitama Sinergi Indonesia (Digitama Consulting) — Data Management Expert (Consultant)** — Sep 2026 – Dec 2026
+*Yogyakarta, Indonesia*
+
+- Authored and presented the Data Management Guidelines for the Sukamara Regency Government, Central Kalimantan (data architecture, master and reference data, databases, data quality) for its move from SPBE to Digital Government (PEMDI), aligned with Satu Data Indonesia, EPSS, SJIG, and the PEMDI Index.
+
 **EFISON Lisan Teknologi — HPC & AI Engineer (M.Sc. Internship)** — Feb 2026 – Jun 2026
 *Semarang, Indonesia*
 

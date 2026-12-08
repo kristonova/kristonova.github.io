@@ -96,6 +96,21 @@ education:
 
 # -----------------------------------------------------------------------------
 experience:
+  - org: PT Digitama Sinergi Indonesia (Digitama Consulting)
+    role:
+      en: Data Management Expert (Consultant)
+      id: Tenaga Ahli Manajemen Data
+    location: {en: "Yogyakarta, Indonesia", id: "Yogyakarta, Indonesia"}
+    start: 2026-09
+    end: 2026-12
+    tier: 1
+    tags: [id-industry, exec]
+    bullets:
+      en:
+        - "Authored and presented the Data Management Guidelines for the Sukamara Regency Government, Central Kalimantan (data architecture, master and reference data, databases, data quality) for its move from SPBE to Digital Government (PEMDI), aligned with Satu Data Indonesia, EPSS, SJIG, and the PEMDI Index."
+      id:
+        - "Menyusun dan memaparkan Pedoman Manajemen Data Pemkab Sukamara, Kalimantan Tengah (arsitektur data, data induk dan referensi, basis data, kualitas data) untuk peralihan dari SPBE ke Pemerintahan Digital (PEMDI), selaras dengan Satu Data Indonesia, EPSS, SJIG, dan Indeks PEMDI."
+
   - org: EFISON Lisan Teknologi
     role:
       en: HPC & AI Engineer (M.Sc. Internship)
@@ -644,6 +659,7 @@ publications:
 # -----------------------------------------------------------------------------
 # kind -> label is resolved in build.py, so titles are stored once only.
 talks:
+  - {date: 2026-12-07, kind: fgd, title: "Tata Kelola dan Arsitektur Data sebagai Landasan Analitik Pengambilan Keputusan (FGD 2 Penyiapan Kerangka Kerja Pengembangan SIPro sebagai Decision Support System)", venue: "Badan Pengembangan Infrastruktur Wilayah (BPIW), Kementerian Pekerjaan Umum RI, Yogyakarta", tier: 1}
   - {date: 2026-11-10, kind: guest_lecture, title: "NL2SQL and KV-Cache Compression — Research Trends in Computer Science and Electronics (Tren Penelitian Ilmu Komputer dan Elektronika)", venue: "Bachelor of Computer Science, Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada", tier: 2}
   - {date: 2026-10-20, kind: seminar, title: "Strategi Pemanfaatan AI untuk Peningkatan Kapasitas Usaha — UMKM Go Smart: Kenali Gizi, Optimalkan AI", venue: "Kantor Wilayah Direktorat Jenderal Perbendaharaan Provinsi DIY, Kementerian Keuangan RI — Treasury Learning Center Yogyakarta", tier: 1}
   - {date: 2026-09-19, kind: invited_talk, title: "Insight Session: Sustainable Life — Malam Kangen FMIPA UGM 2026, 71st Dies Natalis of the Faculty", venue: "Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada", tier: 2}
